@@ -37,7 +37,7 @@ Fedora, Arch, Linux Mint, Ubuntu, Gentoo and more: [pick the file for your syste
 | [**XylarBlox**](https://github.com/XylarBloxHQ/XylarBlox) | The launcher. Start here |
 | [**rosemary-xbhq**](https://github.com/XylarBloxHQ/rosemary-xbhq) | Our build of [Rosemary](https://github.com/microlift/rosemary), which runs the macOS version of Roblox on Linux. XylarBlox installs it for you |
 | [**XylarBlox.Localization**](https://github.com/XylarBloxHQ/XylarBlox.Localization) | The translations, made by the community on [Crowdin](https://crowdin.com/project/xylarblox) |
-| [**XylarBlox.Localization**](https://github.com/XylarBloxHQ/XylarBlox-Android) | The engine XylarBlox uses to run Roblox's Android app on Linux  |
+| [**XylarBlox-Android**](https://github.com/XylarBloxHQ/XylarBlox-Android) | The engine XylarBlox uses to run Roblox's Android app on Linux  |
 
 
 
