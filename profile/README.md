@@ -19,7 +19,6 @@
 
 Press one button and play. XylarBlox downloads Roblox, keeps it up to date and runs it on your Linux PC. There is also an [experimental Windows version](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/windows.md).
 
-- **Made for weak PCs too.** A Low-end PC preset, and the faster renderer picked for you on older AMD graphics.
 - **Private when you want it.** Hide your files from Roblox, block its telemetry and make websites ask before opening it.
 - **Play where you want.** Choose the region of your servers, go back to a recent one and pin your favourite games.
 - **Yours to change.** Seven themes, custom sounds, cursors, fonts and textures.
