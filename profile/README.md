@@ -17,11 +17,13 @@
 
 </div>
 
-Press one button and play. XylarBlox downloads Roblox, keeps it up to date and runs it on your Linux PC.
+Press one button and play. XylarBlox downloads Roblox, keeps it up to date and runs it on your Linux PC. There is also an [experimental Windows version](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/windows.md).
 
 - **Made for weak PCs too.** A Low-end PC preset, and the faster renderer picked for you on older AMD graphics.
 - **Private when you want it.** Hide your files from Roblox, block its telemetry and make websites ask before opening it.
+- **Play where you want.** Choose the region of your servers, go back to a recent one and pin your favourite games.
 - **Yours to change.** Seven themes, custom sounds, cursors, fonts and textures.
+- **In your language.** Italian is in, and more languages come with the next release. [Add yours on Crowdin](https://crowdin.com/project/xylarblox).
 - **Free and open source.** GPL-3.0, so you can read every line.
 
 ## Get it
@@ -34,6 +36,7 @@ Fedora, Arch, Linux Mint, Ubuntu, Gentoo and more: [pick the file for your syste
 | --- | --- |
 | [**XylarBlox**](https://github.com/XylarBloxHQ/XylarBlox) | The launcher. Start here |
 | [**rosemary-xbhq**](https://github.com/XylarBloxHQ/rosemary-xbhq) | Our build of [Rosemary](https://github.com/microlift/rosemary), which runs the macOS version of Roblox on Linux. XylarBlox installs it for you |
+| [**XylarBlox.Localization**](https://github.com/XylarBloxHQ/XylarBlox.Localization) | The translations, made by the community on [Crowdin](https://crowdin.com/project/xylarblox) |
 
 ## Need help?
 
