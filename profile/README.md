@@ -9,7 +9,7 @@
 
 **Roblox and Roblox Studio on Linux, with a launcher you'll want to look at.**
 
-[![Download](https://img.shields.io/github/v/release/XylarBloxHQ/XylarBlox?style=for-the-badge&color=111111&label=download)](https://github.com/XylarBloxHQ/XylarBlox/releases/latest)
+[![Download](https://img.shields.io/badge/release-latest-111111?style=for-the-badge)](https://github.com/XylarBloxHQ/XylarBlox/releases/latest)
 [![Performance](https://img.shields.io/badge/performance-benchmarks-111111?style=for-the-badge)](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/performance.md)
 [![Discord](https://img.shields.io/badge/discord-join-111111?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/CQ6Et3Kws7)
 
