@@ -7,41 +7,29 @@
 
 # XylarBlox
 
-**Roblox and Roblox Studio on Linux, with a launcher you'll want to look at.**
+**Roblox Player on Linux through yx.**
 
-[![Download](https://img.shields.io/badge/release-latest-111111?style=for-the-badge)](https://github.com/XylarBloxHQ/XylarBlox/releases/latest)
-[![Performance](https://img.shields.io/badge/performance-benchmarks-111111?style=for-the-badge)](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/performance.md)
+[![Runtime](https://img.shields.io/badge/runtime-yx-111111?style=for-the-badge)](https://github.com/XylarBloxHQ/yx-runtime)
 [![Discord](https://img.shields.io/badge/discord-join-111111?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/CQ6Et3Kws7)
 
-<a href="https://github.com/XylarBloxHQ/XylarBlox"><img src="https://raw.githubusercontent.com/XylarBloxHQ/XylarBlox/main/assets/screenshots/launcher.png" alt="The XylarBlox home page and settings" width="800"></a>
+<a href="https://github.com/XylarBloxHQ/XylarBlox"><img src="https://raw.githubusercontent.com/XylarBloxHQ/XylarBlox/main/assets/screenshots/launcher.png" alt="XylarBlox launcher" width="800"></a>
 
 </div>
 
-Press one button and play. XylarBlox downloads Roblox, keeps it up to date and runs it on your Linux PC. There is also an [experimental Windows version](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/windows.md).
+XylarBlox launches the official macOS Roblox Player on Linux with the experimental [yx runtime](https://github.com/XylarBloxHQ/yx-runtime). The current launcher branch offers yx as its runtime. Roblox Studio integration is not available in the Linux launcher yet.
 
-- **Private when you want it.** Hide your files from Roblox, block its telemetry and make websites ask before opening it.
-- **Play where you want.** Choose the region of your servers, go back to a recent one and pin your favourite games.
-- **Yours to change.** Seven themes, custom sounds, cursors, fonts and textures.
-- **In your language.** Italian is in, and more languages come with the next release. [Add yours on Crowdin](https://crowdin.com/project/xylarblox).
-- **Free and open source.** GPL-3.0, so you can read every line.
+## Projects
 
-## Get it
-
-Fedora, Arch, Linux Mint, Ubuntu, Gentoo and more: [pick the file for your system](https://github.com/XylarBloxHQ/XylarBlox#install).
-
-## Our projects
-
-| Project | What it is |
+| Project | Status |
 | --- | --- |
-| [**XylarBlox**](https://github.com/XylarBloxHQ/XylarBlox) | The launcher. Start here |
-| [**rosemary-xbhq**](https://github.com/XylarBloxHQ/rosemary-xbhq) | Our build of [Rosemary](https://github.com/microlift/rosemary), which runs the macOS version of Roblox on Linux. XylarBlox installs it for you |
-| [**XylarBlox.Localization**](https://github.com/XylarBloxHQ/XylarBlox.Localization) | The translations, made by the community on [Crowdin](https://crowdin.com/project/xylarblox) |
-| [**XylarBlox-Android**](https://github.com/XylarBloxHQ/XylarBlox-Android) | The engine XylarBlox uses to run Roblox's Android app on Linux  |
+| [XylarBlox](https://github.com/XylarBloxHQ/XylarBlox) | Launcher and account profiles. Build the current yx-only branch from source; published packages may predate this change. |
+| [yx-runtime](https://github.com/XylarBloxHQ/yx-runtime) | Runtime fork, installers and CI builds for Linux, FreeBSD and macOS. Platform support varies; read its compatibility notes. |
+| [XylarBlox.Localization](https://github.com/XylarBloxHQ/XylarBlox.Localization) | Community translations. |
+| [rosemary-xbhq](https://github.com/XylarBloxHQ/rosemary-xbhq) | Legacy runtime fork; the current launcher no longer installs it. |
+| [XylarBlox-Android](https://github.com/XylarBloxHQ/XylarBlox-Android) | Legacy Android engine; the current launcher no longer installs it. |
 
-
-
-## Need help?
+## Help
 
 Ask on [Discord](https://discord.gg/CQ6Et3Kws7) or [open an issue](https://github.com/XylarBloxHQ/XylarBlox/issues).
 
-<sub>XylarBlox isn't affiliated with or endorsed by Roblox Corporation.</sub>
+<sub>XylarBlox is independent and is not affiliated with or endorsed by Roblox Corporation.</sub>
